@@ -18,7 +18,7 @@ from compressor import CompressionMode, compress_image, get_image_info
 # title: Nombre que aparece en la documentación
 # description: Descripción de lo que hace la API
 app = FastAPI(
-    title="Image Compressor API by CDsoft",
+    title="Pixelfit by CDsoft",
     description="API para comprimir imágenes manteniendo la mejor calidad posible",
     version="1.0.0",
 )
