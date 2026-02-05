@@ -1,5 +1,7 @@
 # 🖼️ Image Compressor API (CDsoft)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 API REST para comprimir imágenes manteniendo la mejor calidad posible. Desarrollada con **FastAPI** y **Pillow**.
 
 ## 📋 Características
