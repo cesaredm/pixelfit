@@ -1,4 +1,4 @@
-# 🖼️ Image Compressor API
+# 🖼️ Image Compressor API (CDsoft)
 
 API REST para comprimir imágenes manteniendo la mejor calidad posible. Desarrollada con **FastAPI** y **Pillow**.
 
