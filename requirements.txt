@@ -1,0 +1,14 @@
+# Framework web rápido y moderno para APIs
+fastapi==0.109.0
+
+# Servidor ASGI para correr FastAPI
+uvicorn[standard]==0.27.0
+
+# Librería principal para procesamiento de imágenes
+Pillow==10.2.0
+
+# Para manejar archivos subidos (multipart/form-data)
+python-multipart==0.0.6
+
+# Para validación de datos
+pydantic==2.5.3
